@@ -1,7 +1,7 @@
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/00575fa1-607c-4b6b-87c6-539c854b2b92" />
 
 # Ponytown pokemon !
-[Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Sylveon!
+[Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Sylveon !
 
 
 
@@ -18,4 +18,5 @@
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/7f2cdc0e-122d-4db5-af9c-3689707558ac" />
 
 # Ponytown other characters !
-[Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Seymour the Scientist!
+[Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Seymour the Scientist !
+[dr-vanta](https://github.com/dr-vanta) Is ponytowns Gold / Ethan !
