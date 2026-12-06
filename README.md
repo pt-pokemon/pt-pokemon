@@ -19,4 +19,5 @@
 
 # Ponytown other characters !
 [Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Seymour the Scientist !
+
 [dr-vanta](https://github.com/dr-vanta) Is ponytowns Gold / Ethan !
