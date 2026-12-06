@@ -21,3 +21,5 @@
 [Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Seymour the Scientist !
 
 [dr-vanta](https://github.com/dr-vanta) Is ponytowns Gold / Ethan !
+
+[viimsey](https://github.com/viimsey) Is ponytowns harmonia gropius !
