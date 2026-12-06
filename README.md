@@ -7,6 +7,7 @@
 
 
 
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/04ae8036-64e2-44a4-8e5f-1de52f48382c" />
 
 # Ponytown pokemon gym leaders !
 [Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Iono ! ( Electric gym leader )
@@ -14,6 +15,7 @@
 
 
 
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/7f2cdc0e-122d-4db5-af9c-3689707558ac" />
 
 # Ponytown other characters !
 [Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Seymour the Scientist!
