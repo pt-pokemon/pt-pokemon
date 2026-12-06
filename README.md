@@ -3,7 +3,7 @@
 # Ponytown pokemon !
 [Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Sylveon !
 
-
+[star-employee](https://github.com/star-employee) is Ponytowns Pyroar !
 
 
 
@@ -20,6 +20,6 @@
 # Ponytown other characters !
 [Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Seymour the Scientist !
 
-[dr-vanta](https://github.com/dr-vanta) Is ponytowns Gold / Ethan !
+[dr-vanta](https://github.com/dr-vanta) Is Ponytowns Gold / Ethan !
 
-[viimsey](https://github.com/viimsey) Is ponytowns harmonia gropius !
+[viimsey](https://github.com/viimsey) Is Ponytowns harmonia gropius !
