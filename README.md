@@ -1,16 +1,19 @@
-## Hi there 👋
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/00575fa1-607c-4b6b-87c6-539c854b2b92" />
 
-<!--
-**pt-pokemon/pt-pokemon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ponytown pokemon !
+[Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Sylveon!
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+# Ponytown pokemon gym leaders !
+[Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Iono ! ( Electric gym leader )
+
+
+
+
+
+# Ponytown other characters !
+[Thefreddiedary](https://github.com/Thefreddiedary) is Ponytowns Seymour the Scientist!
