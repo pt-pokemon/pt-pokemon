@@ -5,6 +5,8 @@
 
 [star-employee](https://github.com/star-employee) is Ponytowns Pyroar !
 
+[crucifiedfangs](https://github.com/crucifiedfangs) is Ponytowns Whimsur !
+
 
 
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/04ae8036-64e2-44a4-8e5f-1de52f48382c" />
