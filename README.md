@@ -7,7 +7,9 @@
 
 [crucifiedfangs](https://github.com/crucifiedfangs) is Ponytowns Whimsur !
 
-[MlSANTHR0PY](https://github.com/MlSANTHR0PY) Is Ponytowns Lopunny !
+[MlSANTHR0PY](https://github.com/MlSANTHR0PY) is Ponytowns Lopunny !
+
+[V4MPZNF4NGZ](https://github.com/V4MPZNF4NGZ) is Ponytowns Absol !
 
 
 
@@ -26,4 +28,4 @@
 
 [dr-vanta](https://github.com/dr-vanta) Is Ponytowns Gold / Ethan !
 
-[viimsey](https://github.com/viimsey) Is Ponytowns harmonia gropius !
+[viimsey](https://github.com/viimsey) is Ponytowns harmonia gropius !
