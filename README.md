@@ -11,6 +11,10 @@
 
 [V4MPZNF4NGZ](https://github.com/V4MPZNF4NGZ) is Ponytowns Absol !
 
+[GrimEmbrace](https://github.com/GrimEmbrace) Is Ponytowns Lunala !
+
+[PRISMATICLASER](https://github.com/PRISMATICLASER) Is Ponytowns Necrozma !
+
 
 
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/04ae8036-64e2-44a4-8e5f-1de52f48382c" />
