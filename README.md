@@ -23,6 +23,8 @@
 
 [Kittydummy](https://github.com/kittydummy) Is Ponytowns Rockruff !
 
+[cutiefuI](https://github.com/cutiefuI) Is Ponytowns Alcremie !
+
 
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/04ae8036-64e2-44a4-8e5f-1de52f48382c" />
 
