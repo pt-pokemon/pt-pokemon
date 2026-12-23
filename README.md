@@ -36,6 +36,8 @@
 
 [sp2ke](https://github.com/sp2ke) Is Ponytowns Grusha ! ( Ice gym leader )
 
+[DucksEatBreads](https://github.com/DucksEatBreads) Is Ponytowns Clemont ! ( Electric gym leader )
+
 
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/7f2cdc0e-122d-4db5-af9c-3689707558ac" />
 
