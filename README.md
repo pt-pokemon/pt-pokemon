@@ -33,6 +33,8 @@
 
 [sweetdovey](https://github.com/sweetdovey) Is Ponytwowns Diancie !
 
+[naturalharmoniaa](https://github.com/naturalharmoniaa) Is Ponytowns Petlil !
+
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/04ae8036-64e2-44a4-8e5f-1de52f48382c" />
 
 # Ponytown pokemon gym leaders !
@@ -51,3 +53,5 @@
 [dr-vanta](https://github.com/dr-vanta) Is Ponytowns Gold / Ethan !
 
 [viimsey](https://github.com/viimsey) is Ponytowns harmonia gropius !
+
+[calemholic](https://github.com/calemholic) Is Ponytowns Calem !
