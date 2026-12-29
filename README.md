@@ -47,6 +47,8 @@
 
 [MobIsmissingID](https://github.com/MobIsmissingID) Is Ponytowns Garchomp !
 
+[moonstalkrz](https://github.com/moonstalkrz) Is Ponytowns Marshadow !
+
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/04ae8036-64e2-44a4-8e5f-1de52f48382c" />
 
 # Ponytown pokemon gym leaders !
